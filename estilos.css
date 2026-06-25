@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+.hero{
+    background:#F7F2EA;
+    padding:120px 20px;
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#1B1B1B;
+}
+
+
+
+.beneficios{
+    padding:60px 0;
+}
+
+.productos-destacados{
+    padding:60px 0;
+}
+
+
+footer{
+    background:#222;
+    color:white;
+    padding:40px 0;
+    text-align:center;
+    margin-bottom: 10px;
+}
+
+
+.whatsapp{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    z-index: 999;
+}
+
+
+.card-img-top{
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: white;
+}
+
+.card{
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+img{
+    max-width: 100%;
+}
